@@ -24,6 +24,9 @@ Catalogue on GitHub: https://github.com/adriantapciuc80-web/adrian-global-ai-dig
 | 13 | Supplier Onboarding & Due-Diligence Scoring Kit (Offline Scoring Tool + Templates) | £34.00 / €39.00 | [Buy on Stripe (GBP / EUR)](https://buy.stripe.com/14A7sKh2IgTn3Vj21o3oA0g) |
 | 14 | SaaS Subscription & Licence Spend Audit Kit (Offline Audit Tool + Templates) — Choose Your Price | Choose your price: suggested £19 / €22 (minimum £7 / €8) | [Pay in GBP (Stripe)](https://buy.stripe.com/dRm28qcMs5aFfE19tQ3oA0h) · [Pay in EUR (Stripe)](https://buy.stripe.com/bJedR827O7iNbnL7lI3oA0i) |
 | 15 | AI Workflow Quality Kit | £14.99 / €17.99 | [Pay in GBP (Stripe)](https://buy.stripe.com/cNi28q27OcD70J7dK63oA00) · [Pay in EUR (Stripe)](https://buy.stripe.com/14A14mcMsgTn9fDaxU3oA0j) |
+| 16 | IT Asset Inventory & Lifecycle Register (Offline Browser Tool + Templates) | £29.00 / €34.00 | [Buy on Stripe (GBP / EUR)](https://buy.stripe.com/14AaEW4fW0Up63r21o3oA0t) |
+| 17 | Small Business Cybersecurity Readiness Self-Assessment (Offline Browser Tool + Templates) | £34.00 / €39.00 | [Buy on Stripe (GBP / EUR)](https://buy.stripe.com/6oUeVc7s8cD73Vj9tQ3oA0u) |
+| 18 | Data Cleaning & Quality Check Kit (Offline Browser Tool + Templates) — Choose Your Price | Choose your price: suggested £15 / €17 (minimum £5 / €6) | [Pay in GBP (Stripe)](https://buy.stripe.com/9B64gydQwfPj2Rf7lI3oA0v) · [Pay in EUR (Stripe)](https://buy.stripe.com/dRmfZgcMs5aF9fDdK63oA0w) |
 
 ### 1. AI Business Automation Playbook 2027 (Complete Bundle)
 
@@ -129,6 +132,27 @@ Offline audit tool (Python 3.9+, Windows/macOS/Linux) that reads a subscription 
 **Checkout:** [Pay in GBP (Stripe)](https://buy.stripe.com/cNi28q27OcD70J7dK63oA00) · [Pay in EUR (Stripe)](https://buy.stripe.com/14A14mcMsgTn9fDaxU3oA0j)
 
 Digital kit for checking the quality of AI workflows: it helps a team test AI-generated customer replies before they reach customers and spot invented prices, conflicting dates and replies that need approval. Includes a 10-page PDF guide with a five-step review method and eight scoring criteria, a CSV scorecard, eight fictional scenarios and an answer key. Newly prepared December 2026 English edition. AI output should be checked by a person before use.
+
+### 16. IT Asset Inventory & Lifecycle Register (Offline Browser Tool + Templates)
+
+**Price:** £29.00 / €34.00  
+**Checkout:** [Buy on Stripe (GBP / EUR)](https://buy.stripe.com/14AaEW4fW0Up63r21o3oA0t)
+
+Offline browser tool for keeping one IT asset register: import a CSV register or add assets one by one. It flags duplicate asset IDs, asset tags or serial numbers; assets marked "in use" with no assigned person; invalid dates and missing status; warranties that have expired or end soon; refresh dates that are overdue or due soon; and lost or stolen assets that need follow-up. Includes a 14-page guide, a register template with 15 columns, a fictional sample register, an assignment form, a movement log, a disposal record and a stocktake sheet. Runs locally in the browser, with no installation or internet connection. ZIP download. Administrative tool, not financial advice.
+
+### 17. Small Business Cybersecurity Readiness Self-Assessment (Offline Browser Tool + Templates)
+
+**Price:** £34.00 / €39.00  
+**Checkout:** [Buy on Stripe (GBP / EUR)](https://buy.stripe.com/6oUeVc7s8cD73Vj9tQ3oA0u)
+
+Offline self-assessment for small businesses: 37 weighted control questions in 8 domains, a weighted readiness score and a score for each domain, and a prioritised action plan with owner and target date. Includes a 15-page guide, an assessment answer sheet, an action plan template, an incident contact sheet, an incident log, a joiner-mover-leaver checklist and a backup restore test log. Runs locally in the browser, with no installation or internet connection. ZIP download. Self-assessment based on your own answers, not an audit, penetration test or certification.
+
+### 18. Data Cleaning & Quality Check Kit (Offline Browser Tool + Templates) — Choose Your Price
+
+**Price:** Choose your price: suggested £15 / €17 (minimum £5 / €6)  
+**Checkout:** [Pay in GBP (Stripe)](https://buy.stripe.com/9B64gydQwfPj2Rf7lI3oA0v) · [Pay in EUR (Stripe)](https://buy.stripe.com/dRmfZgcMs5aF9fDdK63oA0w)
+
+Offline browser tool that checks CSV files and lists each issue with its row number, including leading or trailing and repeated spaces, exact duplicate rows and duplicate values in a key column, invalid, ambiguous or mixed date formats, email format problems, number and decimal format problems, and inconsistent capitalisation. Preview the cleaned copy and download it without changing the original file. Includes a 14-page guide, a rules register, a cleaning log, a pre-import checklist and a fictional sample file. Customer chooses the price (suggested £15 / €17, minimum £5 / €6).
 
 ## Delivery, licence and refunds
 
