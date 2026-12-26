@@ -147,6 +147,9 @@ General business resources. Not legal, tax or accounting advice. No sales, views
 - [Listed by Agent listing](https://listedbyagent.com/p/adrian-global-ai-tapciuc-digital-products)
 - [DevElif listing](https://develif.com/s/adrian-global-ai-tapciuc-digital-products)
 - [PromoteIndex listing](https://promoteindex.com/p/adrian-global-ai-tapciuc-digital-products)
+- [Video showcase (English and Arabic catalogue videos)](https://adrian-global-ai-product-videos.deed.page/)
+- [Goldseat.lol listing](https://www.goldseat.lol/p/adrian-global-ai-tapciuc-digital-products)
+- [TuringLinks listing](https://turinglinks.com/link/5506/adrian-global-ai-tapciuc-digital-business-resources)
 
 ## Voluntary support
 
