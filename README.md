@@ -129,3 +129,27 @@ Digital product files. After payment, email adriantapciuc.uk@yahoo.com with your
 Products are licensed for the buyer's own business use; see the licence included with each product. Refund requests: contact support by email with your Stripe receipt reference. UK consumer rights are not affected.
 
 General business resources. Not legal, tax or accounting advice. No sales, views or other results are guaranteed.
+
+## Other public pages and announcements
+
+- [Main catalogue (Vercel)](https://adrian-global-ai-digital-products.vercel.app/)
+- [Main catalogue with searchable product pages](https://adrian-global-ai-product-search.vercel.app/)
+- [Catalogue on GitHub](https://github.com/adriantapciuc80-web/adrian-global-ai-digital-products)
+- [International catalogue on GitHub](https://github.com/adriantapciuc80-web/adrian-global-ai-product-directory)
+- [GitHub profile](https://github.com/adriantapciuc80-web)
+- [English announcement on GitHub](https://github.com/adriantapciuc80-web/adrian-global-ai-digital-products-announcement)
+- [Telegraph: Digital Products for Businesses, Available Worldwide](https://telegra.ph/ADRIAN-GLOBAL-AI-TAPCIUC--Digital-Products-for-Businesses-Available-Worldwide-12-26)
+- [Telegraph: Find the Right English Business Kit](https://telegra.ph/Find-the-Right-English-Business-Kit-Worldwide-Catalogue-and-Checkout-Links-12-26)
+- [Telegraph: Practical English Digital Products for Businesses in Arab Countries](https://telegra.ph/Practical-English-Digital-Products-for-Businesses-in-Arab-Countries-12-26)
+- [Rentry: Which Digital Product Fits Your Business?](https://rentry.co/bmfk2844)
+- [CurlShip listing](https://curlship.com/l/20613)
+- [built.indie listing](https://built.indie.pit.world/p/adrian-global-ai-tapciuc)
+- [Listed by Agent listing](https://listedbyagent.com/p/adrian-global-ai-tapciuc-digital-products)
+- [DevElif listing](https://develif.com/s/adrian-global-ai-tapciuc-digital-products)
+- [PromoteIndex listing](https://promoteindex.com/p/adrian-global-ai-tapciuc-digital-products)
+
+## Voluntary support
+
+If you would like to support the continued development of ADRIAN GLOBAL AI TAPCIUC, you can make a voluntary contribution through Stripe. A contribution is optional, is not a purchase, and does not include any product or service. It is a voluntary contribution to the project, not a tax-deductible charity donation.
+
+[Make a voluntary contribution (Stripe)](https://buy.stripe.com/8x25kCdQw1Yt8bzcG23oA07)
