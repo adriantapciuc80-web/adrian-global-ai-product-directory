@@ -27,6 +27,8 @@ Catalogue on GitHub: https://github.com/adriantapciuc80-web/adrian-global-ai-dig
 | 16 | IT Asset Inventory & Lifecycle Register (Offline Browser Tool + Templates) | £29.00 / €34.00 | [Buy on Stripe (GBP / EUR)](https://buy.stripe.com/14AaEW4fW0Up63r21o3oA0t) |
 | 17 | Small Business Cybersecurity Readiness Self-Assessment (Offline Browser Tool + Templates) | £34.00 / €39.00 | [Buy on Stripe (GBP / EUR)](https://buy.stripe.com/6oUeVc7s8cD73Vj9tQ3oA0u) |
 | 18 | Data Cleaning & Quality Check Kit (Offline Browser Tool + Templates) — Choose Your Price | Choose your price: suggested £15 / €17 (minimum £5 / €6) | [Pay in GBP (Stripe)](https://buy.stripe.com/9B64gydQwfPj2Rf7lI3oA0v) · [Pay in EUR (Stripe)](https://buy.stripe.com/dRmfZgcMs5aF9fDdK63oA0w) |
+| 19 | Construction Variation, Change Order & Delay Register (Offline Tracker + Templates) | £39.00 / €45.00 | [Buy on Stripe (GBP / EUR)](https://buy.stripe.com/bJe7sKfYE7iNfE1cG23oA0x) |
+| 20 | Multi-Site Subcontractor Coordination & Compliance Control System (Offline Tool + Templates) — Choose Your Price | Choose your price: suggested £34 / €39 (minimum £17 / €19) | [Pay in GBP (Stripe)](https://buy.stripe.com/bJebJ0fYE46BcrPfSe3oA0y) · [Pay in EUR (Stripe)](https://buy.stripe.com/8x29AS5k08mR3VjfSe3oA0z) |
 
 ### 1. AI Business Automation Playbook 2027 (Complete Bundle)
 
@@ -153,6 +155,20 @@ Offline self-assessment for small businesses: 37 weighted control questions in 8
 **Checkout:** [Pay in GBP (Stripe)](https://buy.stripe.com/9B64gydQwfPj2Rf7lI3oA0v) · [Pay in EUR (Stripe)](https://buy.stripe.com/dRmfZgcMs5aF9fDdK63oA0w)
 
 Offline browser tool that checks CSV files and lists each issue with its row number, including leading or trailing and repeated spaces, exact duplicate rows and duplicate values in a key column, invalid, ambiguous or mixed date formats, email format problems, number and decimal format problems, and inconsistent capitalisation. Preview the cleaned copy and download it without changing the original file. Includes a 14-page guide, a rules register, a cleaning log, a pre-import checklist and a fictional sample file. Customer chooses the price (suggested £15 / €17, minimum £5 / €6).
+
+### 19. Construction Variation, Change Order & Delay Register (Offline Tracker + Templates)
+
+**Price:** £39.00 / €45.00  
+**Checkout:** [Buy on Stripe (GBP / EUR)](https://buy.stripe.com/bJe7sKfYE7iNfE1cG23oA0x)
+
+Offline register for construction variations, change orders, site instructions and delay events across multiple projects. It calculates notice due dates and response due dates from the notice and response periods you enter for each contract (calendar or working days), and flags ACTION items such as overdue notices, verbal instructions without written confirmation, duplicate references and missing or invalid data, and ATTENTION items such as deadlines coming up, overdue responses and approved items without an approved value. It shows pending, disputed and approved values per currency and a summary by project, and prepares drafts for confirmation of verbal instructions, variation or change notices and delay notices, with placeholders for your contract wording. Includes an offline HTML tool, an 11-page PDF guide, an empty register template, a fictional sample register, three notice and confirmation templates, a change valuation build-up, a delay event record, a notice and correspondence log and a weekly commercial review checklist. Runs locally in the browser, with no installation or internet connection. ZIP download. Administrative record-keeping aid only, not legal or commercial advice.
+
+### 20. Multi-Site Subcontractor Coordination & Compliance Control System (Offline Tool + Templates) — Choose Your Price
+
+**Price:** Choose your price: suggested £34 / €39 (minimum £17 / €19)  
+**Checkout:** [Pay in GBP (Stripe)](https://buy.stripe.com/bJebJ0fYE46BcrPfSe3oA0y) · [Pay in EUR (Stripe)](https://buy.stripe.com/8x29AS5k08mR3VjfSe3oA0z)
+
+Offline control system for subcontractors working across multiple sites. Four linked registers cover sites and their requirements, subcontractors, compliance documents and site assignments. A mobilisation gate marks each assignment CLEARED, ATTENTION or NOT CLEARED, with the reasons, such as missing or expired documents, insurance limits below the site minimum, additional insured not confirmed, or induction or approvals not recorded. It tracks document expiries, including documents that expire during the planned period on site, shows a three-week lookahead coloured by gate result, detects work-area clashes, summarises site readiness by country and prepares document request drafts listing missing, expired and expiring documents for each subcontractor. Includes an offline HTML tool, an 11-page PDF guide, four empty register templates, four fictional sample CSV files, a subcontractor prequalification questionnaire, a pre-mobilisation checklist, a site induction record, a weekly coordination meeting log and a document request log. Runs locally in the browser, with no installation or internet connection. ZIP download. Customer chooses the price (suggested £34 / €39, minimum £17 / €19). Administrative coordination aid only; it checks the records you enter and does not verify documents with insurers or authorities. Not legal, insurance or health-and-safety advice.
 
 ## Delivery, licence and refunds
 
